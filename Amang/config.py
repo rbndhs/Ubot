@@ -6,18 +6,18 @@ from dotenv import load_dotenv
 load_dotenv(".env")
 
 DEVS = [
-    1839010591,
+    1478997683,
 
 ]
-API_ID = int(getenv("API_ID", "1634450"))
+API_ID = int(getenv("API_ID", "23423461"))
 
 
-API_HASH = getenv("API_HASH", "1a42e816cae8d86e71a4c466bba19b8c")
+API_HASH = getenv("API_HASH", "55224304c3d8ded1c6d968398372d1af")
 
-BOT_TOKEN = getenv("BOT_TOKEN", "6047134953:AAGl1pf44VOe7ACMfTah8YPtbDayO9rEPPs")
+BOT_TOKEN = getenv("BOT_TOKEN", "9218955210:AAF_-TU8YTuzMjN_-FYskAyEVvnYe8KYQLs")
 OWNER = int(getenv(
     "OWNER",
-    b64decode("MTgzOTAxMDU5MQ==").decode(
+    b64decode("MTQ3ODk5NzY4Mw==").decode(
         "utf-8"
     ),
 )
@@ -25,14 +25,14 @@ OWNER = int(getenv(
 
 MAX_BOT = int(getenv("MAX_BOT", "20"))
 
-SELLER_GROUP=int(getenv("SELLER_GROUP", "-1001655255241"))
+SELLER_GROUP=int(getenv("SELLER_GROUP", "-1002129638870"))
 
 RESI = getenv(
     "RESI", "26646379b9945347b1fc403cb40bcbc6407f1f8106ba8d4b02a9b399999d100c")
 
-LOGS = int(getenv("LOGS", "-1001655255241"))
+LOGS = int(getenv("LOGS", "-1002129638870"))
 
-COMMAND = getenv("COMMAND", ". , ? ;")
+COMMAND = getenv("COMMAND", "+ , ? ;")
 cmd = COMMAND.split()
 
 blacklist_chat_encoded = "LTEwMDE2OTI3NTE4MjEgLTEwMDE0NzM1NDgyODMgLTEwMDE0NTk4MTI2NDQgLTEwMDE0MzMyMzg4MjkgLTEwMDE0NzY5MzY2OTYgLTEwMDEzMjcwMzI5NSAtMTAwMTI5NDE4MTQ5OSAtMTAwMTQxOTUxNjk4NyAtMTAwMTIwOTQzMjA3MCAtMTAwMTI5NjkzNDU4NSAtMTAwMTQ4MTM1NzU3MCAtMTAwMTQ1OTcwMTA5OSAtMTAwMTEwOTgzNzg3MCAtMTAwMTQ4NTM5MzY1MiAtMTAwMTM1NDc4Njg2MiAtMTAwMTEwOTUwMDkzNiAtMTAwMTM4NzY2Njk0NCAtMTAwMTM5MDU1MjkyNiAtMTAwMTc1MjU5Mjc1MyAtMTAwMTc3NzQyODI0NCAtMTAwMTc3MTQzODI5OCAtMTAwMTI4NzE4ODgxNyAtMTAwMTgxMjE0Mzc1MCAtMTAwMTg4Mzk2MTQ0NiAtMTAwMTc1Mzg0MDk3NSAtMTAwMTg5NjA1MTQ5MSAtMTAwMTU3ODA5MTgyNyAtMTAwMTkyNzkwNDQ1OSAtMTAwMTU3ODg1NDE1MA=="
@@ -44,12 +44,12 @@ BLACKLIST_CHAT = blacklist_chat_integers
 
 MONGO_URL = getenv(
     "MONGO_URL",
-    "mongodb+srv://magicm:magicm@cluster0.8rqp3hg.mongodb.net/?retryWrites=true&w=majority",
+    "mongodb+srv://ubot:abin12pol@cluster0.lwayltv.mongodb.net/",
 )
 
 SESSION = getenv(
     "SESSION",
-    "BQEHOHgAURd7SyJs9NQWRzs2U_DOdlD1JL7HkFopnjsPhgAX5ySYSSTpuDR9X_c5BWTSBchlH4PlLjy_GRllePvwjW-GT9ZmsI6N7SO9DK6wD_DSsJAsAg-d8aXOOJkKxrqATUGSxgds3xcrpfU8CDTnRhwaBMlVJ-Q5j_XqOicBj8sMGOsFX8-bVDnmnJZMBhj6H4R1TJ10PKWHsOZOQXn_nn4CmZIiZm7HQtIsJp9-sJp-cLDNprbarsw3u3az6ISL4fG-3jzrKRi1ftZWnYV6JtpsBw9cK4oVw0DtDdjsGP1QVrzFf8KVIoIeGWvsMx8WYuh68R4sHuFQ_TBZFw2D4PX7hAAAAAF_PaDVAA",
+    "BQHHjswAWsTMnTmyDZ1EAwRqrB5ZM8ACYWP4VRvqqRVXAoP8nRWr7sNgkJEkNHWuaCSW9Un1tTuj9c0IktDJDhxqz9YlyYqeggg0fnq6LRW0DnnqBAx-x9Z0MawCmr0jDs7oKLIrFq4ZUngN0G1PT9Mok8mDZWen0S1znQsa9-ol_Spak9XLEyo3BRCk7xzqSKTgHSwhdgPkQWgAG5vVONE1xkbe9lKUMlpPQeJLGsb1gd6g-39n1AvjiFFgIuZYJgrdGZliWjPyz1aKMCrF_Gzqr-K1OZVLDL7dWSVoPfHczh628GlbJsUg0-b4Sr346fMe8Asep7OowcyHh5lwDmNfupGMSwAAAABYJ7azAA",
 )
 
 TEXT_PAYMENT = getenv(
